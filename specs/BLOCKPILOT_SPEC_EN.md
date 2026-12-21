@@ -1,7 +1,7 @@
 # PILOT_SPEC_PA1_H15 — PA1 pilot specification, frozen before computation (10-12-2026)
 English translation of the hashed specification file `PILOT_SPEC_PA1_H15.md`. SHA-256 of the original (Vietnamese) file: d473ea9ccc0e3e4018046051da121b45fe99cc2896ad47eb8f0c8bb79246caec. The original is available on request. Names of people and of software assistants are replaced by role words, references to internal instruction files and to publication planning are omitted, and local folders are replaced by environment-variable names.
 
-In this translation "SDS" denotes the authors' related study of sensor drift (cited in the paper), whose internal code name is omitted.
+In this translation "SDS" denotes a separate study of sensor drift by the same authors, not part of this paper, whose internal code name is omitted.
 
 Every change after hashing is recorded in `PILOT_SPEC_PA1_DEVIATIONS.md`; this file is not edited.
 

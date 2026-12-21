@@ -1,7 +1,7 @@
 # H15 pilot specification (blocks V, A, F) · written 12-12-2026 before computing new numbers
 English translation of the hashed specification file `Q1P_SPEC_H15.md`. SHA-256 of the original (Vietnamese) file: 2e2b2a71e351cf407eca1fb23197f2feac12a153bd9bc3e67b90647e4e8e8b0c. The original is available on request. Names of people and of software assistants are replaced by role words, references to internal instruction files and to publication planning are omitted, and local folders are replaced by environment-variable names.
 
-In this translation "SDS" denotes the authors' related study of sensor drift (cited in the paper), whose internal code name is omitted.
+In this translation "SDS" denotes a separate study of sensor drift by the same authors, not part of this paper, whose internal code name is omitted.
 
 Definition source: an internal exploratory note, sections 1, 3 (rows PB1, PB2, PB3) and 6.
 **Exploratory.** UNSW and CIC Active **have both already been seen** (pilot S1a, S1d.1, CIC confirmation 23-11, PA1 10-12). There is no blind set. Do not open the CIC attack packages, do not run CIC Idle, do not download data.

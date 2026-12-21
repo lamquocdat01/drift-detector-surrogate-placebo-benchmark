@@ -115,9 +115,14 @@ For CESNET, three of the 322 series share a name with another series, so the per
 
 ## How to cite
 
-Lam Quoc D., Nguyen Xuan T., Le Nhut Thanh Q., Lam Van T., Le Trung D., Truong Nguyen Thang L. *What shuffling hides: surrogate and placebo controls for benchmarking concept-drift detectors on IoT device streams*. Manuscript, 2026. Code: <https://github.com/lamquocdat01/drift-detector-surrogate-placebo-benchmark>, release `v1.0`.
+Lam Quoc D., Nguyen Xuan T., Le Nhut Thanh Q., Lam Van T., Le Trung D., Truong Nguyen Thang L. *What shuffling hides: surrogate and placebo controls for benchmarking concept-drift detectors on IoT device streams*. Manuscript, 2026. Code: <https://github.com/lamquocdat01/drift-detector-surrogate-placebo-benchmark>, release `v1.0.1`.
 
 Please also cite the datasets you use.
+
+## Changelog
+
+- `v1.0.1` (2026-12-21): corrected two sentences in the English specification translations that referred to a study no longer cited in the paper; no code, data or result changed.
+- `v1.0` (2026-12-21): initial public release.
 
 ## Licence
 
