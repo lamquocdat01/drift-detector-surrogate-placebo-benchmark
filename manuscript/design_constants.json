@@ -1,0 +1,179 @@
+{
+ "_note": "Design constants fixed in hashed specifications (not results). Each entry names its source. Read by code/paper_numbers.py.",
+ "alpha": {
+  "value": 0.05,
+  "source": "P4/BENCH_SPEC_H15.md header (SHA fbfaf7df...)"
+ },
+ "majority": {
+  "value": 0.5,
+  "source": "BENCH_SPEC §4: k = #{pi_d >= 0.5}"
+ },
+ "cusum_k": {
+  "value": 0.5,
+  "source": "BENCH_SPEC §3 row 6"
+ },
+ "adwin_delta": {
+  "value": 0.002,
+  "source": "BENCH_SPEC §3 row 1 (river 0.27.0 default)"
+ },
+ "kswin_alpha": {
+  "value": 0.005,
+  "source": "BENCH_SPEC §3 row 2"
+ },
+ "kswin_window": {
+  "value": 100,
+  "source": "BENCH_SPEC §3 row 2"
+ },
+ "kswin_stat": {
+  "value": 30,
+  "source": "BENCH_SPEC §3 row 2"
+ },
+ "ph_threshold": {
+  "value": 50,
+  "source": "BENCH_SPEC §3 row 3"
+ },
+ "ph_delta": {
+  "value": 0.005,
+  "source": "BENCH_SPEC §3 row 3"
+ },
+ "ph_min_instances": {
+  "value": 30,
+  "source": "BENCH_SPEC §3 row 3"
+ },
+ "hddm_drift_conf": {
+  "value": 0.001,
+  "source": "BENCH_SPEC §3 rows 4-5"
+ },
+ "hddmw_lambda": {
+  "value": 0.05,
+  "source": "BENCH_SPEC §3 row 5"
+ },
+ "ctm_block_cic_min": {
+  "value": 180,
+  "source": "BENCH_SPEC §5 last bullet"
+ },
+ "ces_ref_days": {
+  "value": 28,
+  "source": "BENCH_SPEC §2 table (days 112-139)"
+ },
+ "ces_mon_days": {
+  "value": 140,
+  "source": "BENCH_SPEC §2 table (days 140-279)"
+ },
+ "unsw_mon_points": {
+  "value": 23040,
+  "source": "BENCH_SPEC §2 table"
+ },
+ "cic_mon_points": {
+  "value": 5040,
+  "source": "BENCH_SPEC §2 table"
+ },
+ "cic_window_min": {
+  "value": 360,
+  "source": "BENCH_SPEC §2 table (window 540-900)"
+ },
+ "pc_start_day": {
+  "value": 3,
+  "source": "BENCH_SPEC §5 (from monitoring day 3)"
+ },
+ "cluster_min": {
+  "value": 60,
+  "source": "BENCH_SPEC §5"
+ },
+ "boot_B": {
+  "value": 2000,
+  "source": "BENCH_SPEC §4 (2000 resamples, seed 0)"
+ },
+ "qv_nu_main": {
+  "value": 5,
+  "source": "P1/Q1P_SPEC_H15.md §2 (nu = 5)"
+ },
+ "q1p_A_days": {
+  "value": 2,
+  "source": "Q1P_SPEC §3 (P(alarm within 2 days))"
+ },
+ "q1p_F_days": {
+  "value": 3,
+  "source": "Q1P_SPEC §4 (P(alarm within 3 days))"
+ },
+ "gate_a_thr": {
+  "value": 0.2,
+  "source": "P1/M1_SPEC_H15.md §5 (a)"
+ },
+ "gate_b_thr": {
+  "value": 0.15,
+  "source": "M1_SPEC §5 (b)"
+ },
+ "gate_c_thr": {
+  "value": 0.5,
+  "source": "M1_SPEC §5 (c)"
+ },
+ "gate_min_det": {
+  "value": 4,
+  "source": "M1_SPEC §5 (< 4/8)"
+ },
+ "b1_thr": {
+  "value": 0.1,
+  "source": "BENCH_SPEC §6 B1 (2 alpha)"
+ },
+ "b3_power_thr": {
+  "value": 0.8,
+  "source": "BENCH_SPEC §6 B3"
+ },
+ "b_min_det": {
+  "value": 6,
+  "source": "BENCH_SPEC §6 B1/B2/B4 (>= 6/8)"
+ },
+ "law_piE_thr": {
+  "value": 0.2,
+  "source": "P1/PILOT_SPEC_PA1_H15.md (L5)"
+ },
+ "v_cov_thr": {
+  "value": 0.7,
+  "source": "Q1P_SPEC §2 gate V"
+ },
+ "v_catch_thr": {
+  "value": 0.5,
+  "source": "Q1P_SPEC §2 gate V"
+ },
+ "dist_hi": {
+  "value": 0.9,
+  "source": "numbers_bench.pi_D_distribution key 'ge_0.9' (BENCH_SPEC §4 distribution report)"
+ },
+ "dist_lo": {
+  "value": 0.1,
+  "source": "numbers_bench.pi_D_distribution key 'le_0.1'"
+ },
+ "adwin_clock": {
+  "value": 32,
+  "source": "BENCH_SPEC §3 row 1"
+ },
+ "adwin_max_buckets": {
+  "value": 5,
+  "source": "BENCH_SPEC §3 row 1"
+ },
+ "adwin_min_window": {
+  "value": 5,
+  "source": "BENCH_SPEC §3 row 1"
+ },
+ "adwin_grace": {
+  "value": 10,
+  "source": "BENCH_SPEC §3 row 1"
+ },
+ "ph_alpha": {
+  "value": 0.9999,
+  "source": "BENCH_SPEC §3 row 3"
+ },
+ "hddm_warn_conf": {
+  "value": 0.005,
+  "source": "BENCH_SPEC §3 rows 4-5"
+ },
+ "kswin_st_min": {
+  "value": 0.1,
+  "source": "BENCH_SPEC §3 row 2 (st > 0.1)"
+ },
+ "siegmund_c": {
+  "value": 1.166,
+  "source": "BENCH_SPEC §3 row 6 (b = h + 1.166)"
+ }
+}
